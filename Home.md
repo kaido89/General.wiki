@@ -10,3 +10,8 @@ args = parser.parse_args()
 args.accounts
 args.option
 ```
+
+Python pass as input
+```
+getpass.getpass("Enter your password: ")
+```
