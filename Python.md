@@ -15,6 +15,15 @@ Python pass as input
 getpass.getpass("Enter your password: ")
 ```
 
+Python rest api
+```
+session = requests.Session()
+payload = {"username": username, "password": password}
+post_data = session.post(website_url + "/rest/token", data=json.dumps(payload))
+try:
+    token = post_data.json()['response']['token']
+```
+
 Python today
 ```
 from datetime import datetime
