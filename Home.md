@@ -24,6 +24,12 @@ try:
     token = post_data.json()['response']['token']
 ```
 
+Python today
+```
+from datetime import datetime
+today = datetime.now().date()
+```
+
 Bash
  
 SCP command
