@@ -14,3 +14,9 @@ Python pass as input
 ```
 getpass.getpass("Enter your password: ")
 ```
+
+Python today
+```
+from datetime import datetime
+today = datetime.now().date()
+```
