@@ -13,6 +13,15 @@ args.option
 Python pass as input
 ```
 getpass.getpass("Enter your password: ")
+payload = {"username": username, "password": password}
+post_data = session.post(website_url + "/rest/token", data=json.dumps(payload))
+try:
+    token = post_data.json()['response']['token']
+```
+
+Python rest api
+```
+session = requests.Session()
 ```
 
 Bash
