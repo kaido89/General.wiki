@@ -1,4 +1,3 @@
-
 Python parseargs
 
 ```
@@ -17,8 +16,6 @@ getpass.getpass("Enter your password: ")
 ```
 
 Bash
-
-Welcome to the Bash_Training wiki!
  
 SCP command
 
