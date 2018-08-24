@@ -80,4 +80,5 @@ SSM store parameter
 aws ssm put-parameter --name *name* --value *name_value*  --type SecureString
 aws ssm describe-parameters
 aws ssm get-parameter --name *name*  --with-decryption
+aws ssm delete-parameter --name *name*
 ```
