@@ -32,3 +32,14 @@ aws ssm describe-parameters
 aws ssm get-parameter --name *name*  --with-decryption
 aws ssm delete-parameter --name *name*
 ```
+
+Add public key to ec2 instance
+Stop instance
+```
+#cloud-config
+cloud_final_modules:
+- [ssh, always]
+ssh_deletekeys: false
+ssh_authorized_keys:
+- ssh-rsa #### Public Key ###
+```
