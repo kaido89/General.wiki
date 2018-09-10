@@ -18,6 +18,7 @@ Boto3 handle code
 session = boto3.Session(profile_name='',region_name='')
 ec2 = session.client("ec2")
 ec2["RouteTables"][0]['Routes']
+s3 = session.resource('s3')
 ```
 
 CloudTrail watch
