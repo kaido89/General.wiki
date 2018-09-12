@@ -82,3 +82,9 @@ aws ssm describe-parameters
 aws ssm get-parameter --name *name*  --with-decryption
 aws ssm delete-parameter --name *name*
 ```
+
+Git revert previous change
+```
+git reset --soft HEAD~2
+git push -u origin master --force
+```
