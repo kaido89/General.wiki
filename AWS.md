@@ -7,6 +7,12 @@ aws iam get-credential-report --output text --query Content  | base64 -D
 
 ```
 
+Assume role
+```
+response = client_sts.assume_role(RoleArn=arn, RoleSessionName=session_name)
+boto3.Session(aws_access_key_id=response['Credentials']['AccessKeyId'], aws_secret_access_key=response['Credentials']['SecretAccessKey'], aws_session_token=response['Credentials']['SessionToken'], region_name='us-east-1')
+```
+
 Get EC2 meta data
 
 ```
