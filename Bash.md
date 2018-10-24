@@ -13,3 +13,7 @@ Curl
 curl -k https://splunk.****.com:8089/services/auth/login --data-urlencode username=**User** --data-urlencode password=**Pass**
 curl -k -H "Authorization: Splunk **Session Key** https://splunk.****.com:8089/
 ```
+RSYNC
+```
+rsync -av -e "ssh -i ~/.ssh/privatekey.pem" --exclude=".*" ~/source/ root@IPAddress:/destination
+```
