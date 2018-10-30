@@ -51,3 +51,10 @@ ssh_deletekeys: false
 ssh_authorized_keys:
 - ssh-rsa #### Public Key ###
 ```
+Get policy on JSON format
+```
+session = boto3.Session(profile_name='',region_name='')
+s3 = session.client("s3")
+bucket_policy = s3.get_bucket_policy(Bucket=bucket_name)
+policy = json.loads(bucket_policy['Policy'])
+```
