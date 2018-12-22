@@ -17,3 +17,8 @@ RSYNC
 ```
 rsync -av -e "ssh -i ~/.ssh/privatekey.pem" --exclude=".*" ~/source/ root@IPAddress:/destination
 ```
+
+Process Associated with port
+```
+sudo ss -tulpn
+```
