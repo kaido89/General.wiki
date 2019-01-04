@@ -51,6 +51,7 @@ Curl
 ```
 curl -k https://splunk.****.com:8089/services/auth/login --data-urlencode username=**User** --data-urlencode password=**Pass**
 curl -k -H "Authorization: Splunk **Session Key** https://splunk.****.com:8089/
+curl -X GET https://IPADRESS:8443/Jenkins -k
 ```
 RSYNC
 ```
@@ -102,4 +103,9 @@ Git revert previous change
 ```
 git reset --soft HEAD~2
 git push -u origin master --force
+```
+
+NMAP Discover Port Scan
+```
+nmap -Pn IPADDRESS
 ```
