@@ -109,3 +109,8 @@ NMAP Discover Port Scan
 ```
 nmap -Pn IPADDRESS
 ```
+
+boto3 filters
+```
+client.describe_network_interfaces(Filters=[{'Name': 'group-id', 'Values': [sg_group_id]}], MaxResults=1000)
+```
