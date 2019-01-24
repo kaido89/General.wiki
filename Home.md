@@ -114,3 +114,13 @@ boto3 filters
 ```
 client.describe_network_interfaces(Filters=[{'Name': 'group-id', 'Values': [sg_group_id]}], MaxResults=1000)
 ```
+
+LDAP search
+```
+from ldap3 import Server, Connection, ALL, ALL_ATTRIBUTES, ALL_OPERATIONAL_ATTRIBUTES
+user_list = ['kaido89']
+server = Server('ldap.github.com', get_info=ALL)
+conn = Connection(server, user="github\kaido89", password="kaido89Pass", auto_bind=True)
+for user in user_list:
+conn.search('dc=github,dc=com', '(&(objectclass=person)(mailNickname=' + user + '))', attributes=[ALL_ATTRIBUTES,ALL_OPERATIONAL_ATTRIBUTES])
+```
