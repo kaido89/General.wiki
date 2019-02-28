@@ -1,8 +1,11 @@
 Security Incident Handling in Linux<br>
-https://www.sans.org/media/score/checklists/ID-Linux.pdf
-
-Open Source (HIDS (host-based intrusion detection), log monitoring, and Security Incident Management (SIM)/Security Information and Event Management (SIEM))
-OSEC https://www.ossec.net/
-
-Security Events to Incident
-https://www.sans.org/reading-room/whitepapers/incident/events-incidents-646
+https://www.sans.org/media/score/checklists/ID-Linux.pdf<br>
+<br>
+Open Source (HIDS (host-based intrusion detection), log monitoring, and Security Incident Management <br>(SIM)/Security Information and Event Management (SIEM))<br>
+OSEC https://www.ossec.net/<br>
+<br>
+Security Events to Incident<br>
+https://www.sans.org/reading-room/whitepapers/incident/events-incidents-646<br>
+<br>
+Security Forensics<br>
+http://www.tekdefense.com/automater/<br>
