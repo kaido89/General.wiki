@@ -9,3 +9,5 @@ https://www.sans.org/reading-room/whitepapers/incident/events-incidents-646<br>
 <br>
 Security Forensics<br>
 http://www.tekdefense.com/automater/<br>
+ELK Incidents<br>
+https://www.youtube.com/watch?v=v69kyU5XMFI<br>
