@@ -6,7 +6,7 @@ OSEC https://www.ossec.net/<br>
 <br>
 Security Events to Incident<br>
 https://www.sans.org/reading-room/whitepapers/incident/events-incidents-646<br>
-<br>
+https://www.sans.org/cyber-security-summit/archives<br>
 Security Forensics<br>
 http://www.tekdefense.com/automater/<br>
 ELK Incidents<br>
