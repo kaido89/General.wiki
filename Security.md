@@ -11,8 +11,8 @@ Security Forensics<br>
 http://www.tekdefense.com/automater/<br>
 ELK Incidents<br>
 https://www.youtube.com/watch?v=v69kyU5XMFI<br>
-OWASP (Application Security Verification Standard)
-https://www.owasp.org/index.php/Category:OWASP_Application_Security_Verification_Standard_Project
-https://github.com/OWASP/ASVS/raw/master/4.0/OWASP%20Application%20Security%20Verification%20Standard%204.0-en.pdf
-Cheat Sheet Series
-https://github.com/OWASP/CheatSheetSeries/blob/master/Index.md
+OWASP (Application Security Verification Standard)<br>
+https://www.owasp.org/index.php/Category:OWASP_Application_Security_Verification_Standard_Project<br>
+https://github.com/OWASP/ASVS/raw/master/4.0/OWASP%20Application%20Security%20Verification%20Standard%204.0-en.pdf<br>
+Cheat Sheet Series<br>
+https://github.com/OWASP/CheatSheetSeries/blob/master/Index.md<br>
