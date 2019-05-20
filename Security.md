@@ -16,3 +16,7 @@ https://www.owasp.org/index.php/Category:OWASP_Application_Security_Verification
 https://github.com/OWASP/ASVS/raw/master/4.0/OWASP%20Application%20Security%20Verification%20Standard%204.0-en.pdf<br>
 Cheat Sheet Series<br>
 https://github.com/OWASP/CheatSheetSeries/blob/master/Index.md<br>
+<br>
+Security Awareness<br>
+https://github.com/PagerDuty/postmortem-docs<br>
+https://github.com/PagerDuty/security-training<br>
