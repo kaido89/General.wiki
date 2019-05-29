@@ -115,6 +115,11 @@ NMAP Discover Port Scan
 nmap -Pn IPADDRESS
 ```
 
+Create lambda layer
+```
+https://github.com/kaido89/AWS_All/blob/master/functions/create_lambda_layer
+```
+
 boto3 filters
 ```
 client.describe_network_interfaces(Filters=[{'Name': 'group-id', 'Values': [sg_group_id]}], MaxResults=1000)
