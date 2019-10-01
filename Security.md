@@ -24,3 +24,6 @@ https://github.com/OWASP/CheatSheetSeries/blob/master/Index.md<br>
 Security Awareness<br>
 https://github.com/PagerDuty/postmortem-docs<br>
 https://github.com/PagerDuty/security-training<br>
+<br>
+Forensics<br>
+https://forensicate.cloud/ws1/<br>
