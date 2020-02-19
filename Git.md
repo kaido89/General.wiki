@@ -1,14 +1,14 @@
 git reset --soft HEAD@{1}
 
-revert previous change
-git reset --soft HEAD~2
-git push -u origin master --force
+revert previous change<br>
+git reset --soft HEAD~2<br>
+git push -u origin master --force<br>
 
 
-# Rebase GIT after PR
-git remote add central https://github.com/REPOOWNER/RENAME.git
-git fetch central master
-git rebase central/master
-git branch NEW_FEATURE
-git checkout NEW_FEATURE
-git push -u origin NEW_FEATURE
+# Rebase GIT after PR<br>
+git remote add central https://github.com/ORIGINAL_REPO_OWNER/ORIGINAL_REPO.git<br>
+git fetch central master<br>
+git rebase central/master<br>
+git branch NEW_FEATURE<br>
+git checkout NEW_FEATURE<br>
+git push -u origin NEW_FEATURE<br>
