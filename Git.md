@@ -12,3 +12,8 @@ git rebase central/master<br>
 git branch NEW_FEATURE<br>
 git checkout NEW_FEATURE<br>
 git push -u origin NEW_FEATURE<br>
+
+# Change to Previous git commit <br>
+git checkout master
+git reset --hard <old_commit_id>
+git push -f origin master
