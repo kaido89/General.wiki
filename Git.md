@@ -1,19 +1,26 @@
+# Revert Previous change
+```
 git reset --soft HEAD@{1}
-
-revert previous change<br>
-git reset --soft HEAD~2<br>
-git push -u origin master --force<br>
-
+```
+or
+```
+git reset --soft HEAD~2
+git push -u origin master --force
+```
 
 # Rebase GIT after PR<br>
-git remote add central https://github.com/ORIGINAL_REPO_OWNER/ORIGINAL_REPO.git<br>
-git fetch central master<br>
-git rebase central/master<br>
-git branch NEW_FEATURE<br>
-git checkout NEW_FEATURE<br>
-git push -u origin NEW_FEATURE<br>
+```
+git remote add central https://github.com/ORIGINAL_REPO_OWNER/ORIGINAL_REPO.git
+git fetch central master
+git rebase central/master
+git branch NEW_FEATURE
+git checkout NEW_FEATURE
+git push -u origin NEW_FEATURE
+```
 
 # Change to Previous git commit <br>
-git checkout master<br>
-git reset --hard <old_commit_id><br>
-git push -f origin master<br>
+```
+git checkout master
+git reset --hard <old_commit_id>
+git push -f origin master
+```
