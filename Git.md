@@ -24,3 +24,10 @@ git checkout master
 git reset --hard <old_commit_id>
 git push -f origin master
 ```
+
+# Rebase after PR from fork branch<br>
+```
+git remote add upstream https://github.com/upstream/repo.git
+git pull --rebase upstream master
+git push --force-with-lease origin master
+```
