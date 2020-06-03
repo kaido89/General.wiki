@@ -140,3 +140,8 @@ conn = Connection(server, user="github\kaido89", password="kaido89Pass", auto_bi
 for user in user_list:
 conn.search('dc=github,dc=com', '(&(objectclass=person)(mailNickname=' + user + '))', attributes=[ALL_ATTRIBUTES,ALL_OPERATIONAL_ATTRIBUTES])
 ```
+
+Check AWS
+```
+https://forensicate.cloud/
+```
